@@ -1,45 +1,116 @@
-<h1 align="center">Hi, I'm Nadesh 👋</h1>
-<h3 align="center">Aspiring Cloud & DevOps Engineer</h3>
+\<div align="center">
 
-<p align="center">
-  Learning in public • Building with AWS, Terraform, Docker & Kubernetes
-</p>
+# Nadesh M
 
-## 🛠️ Tech Stack
+### Aspiring Cloud & DevOps Engineer
 
-**Cloud**
+Building • Automating • Deploying • Monitoring
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Cloud+Infrastructure+%7C+AWS;Infrastructure+as+Code+%7C+Terraform;Containerization+%7C+Docker+%26+Kubernetes;CI%2FCD+%7C+Automation+%26+DevOps;Monitoring+%7C+Prometheus+%26+Grafana](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Cloud+Infrastructure+%7C+AWS;Infrastructure+as+Code+%7C+Terraform;Containerization+%7C+Docker+%26+Kubernetes;CI%2FCD+%7C+Automation+%26+DevOps;Monitoring+%7C+Prometheus+%26+Grafana)" />
 
-**DevOps & IaC**
+\<br/>
 
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+\<a href="[https://www.linkedin.com/in/nadesh-m](https://www.linkedin.com/in/nadesh-m)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\<a href="[https://github.com/Nadesh-M](https://github.com/Nadesh-M)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
+\</div>
 
-**CI/CD & Version Control**
+---
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## 👨‍💻 About Me
 
-**Monitoring**
+I'm an aspiring **Cloud & DevOps Engineer** passionate about cloud infrastructure, automation, and modern deployment technologies.
 
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+- ☁️ Exploring cloud infrastructure with AWS.
+- 🏗️ Automating infrastructure using Terraform.
+- 🐳 Working with Docker and Kubernetes.
+- ⚙️ Building CI/CD pipelines with Jenkins and GitHub Actions.
+- 📊 Exploring monitoring and observability with Prometheus and Grafana.
+- 🐧 Practicing Linux administration and Bash scripting.
+- 🚀 Learning by building practical projects and solving real-world challenges.
 
-**OS & Scripting**
+**Goal:** Build scalable, automated, reliable, and production-ready cloud infrastructure.
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+---
 
-## 📈 GitHub Stats
+## 🛠️ Technical Arsenal
 
-![Nadesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nadesh-M&show_icons=true&theme=tokyonight)
+### ☁️ Cloud Platforms
 
-## 📫 Connect with me
+\<p>
+\<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="55" />
+\</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nadesh-m)
+### 🏗️ Infrastructure as Code
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=terraform,ansible](https://skillicons.dev/icons?i=terraform,ansible)" height="55" />
+\</p>
+
+### 🐳 Containers & Orchestration
+
+\<p> \<img src="[https://skillicons.dev/icons?i=docker,kubernetes](https://skillicons.dev/icons?i=docker,kubernetes)" height="55" /> \</p>
+
+### ⚙️ CI/CD & Version Control
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=jenkins,githubactions,git,github](https://skillicons.dev/icons?i=jenkins,githubactions,git,github)" height="55" />
+\</p>
+
+### 📊 Monitoring & Observability
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=prometheus,grafana](https://skillicons.dev/icons?i=prometheus,grafana)" height="55" />
+\</p>
+
+### 🐧 Operating Systems & Programming
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=linux,bash,python](https://skillicons.dev/icons?i=linux,bash,python)" height="55" />
+\</p>
+
+---
+
+## 🎯 Current Focus
+
+```yaml
+currently_learning:
+  - Advanced AWS
+  - Terraform
+  - Kubernetes
+  - Ansible
+  - CI/CD Automation
+  - Cloud Monitoring
+
+interests:
+  - Cloud Architecture
+  - Infrastructure Automation
+  - DevOps Engineering
+  - Site Reliability Engineering
+```
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">
+\<a href="[https://www.linkedin.com/in/nadesh-m](https://www.linkedin.com/in/nadesh-m)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+\</a>
+\<a href="[https://github.com/Nadesh-M](https://github.com/Nadesh-M)">
+\<img src="[https://img.shields.io/badge/GitHub-Explore_My_Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore_My_Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\</p>
+
+\<div align="center">
+
+### Automate Everything. Monitor Everything. Improve Every Day.
+
+**Thanks for visiting my profile!**
+
+\</div>
+
